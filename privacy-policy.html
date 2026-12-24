@@ -25,15 +25,19 @@
 <body>
 <h1>Privacy Policy — Toon Cast Studio</h1>
 
-<p><strong>Effective Date:</strong> December 20, 2026</p>
+<p><strong>Effective Date:</strong> December 24, 2026</p>
 <p><strong>Package Name:</strong> <code>com.ind.tools</code></p>
 <p><strong>App Name:</strong> Toon Cast Studio</p>
-<p><strong>Developer Contact:</strong> <a href="mailto:sonusk869957@gmail.com">sonusk869957@gmail.com</a></p>
+<p><strong>Developer Contact:</strong> <a href="mailto:sonusk869957@gmail.com.com">sonusk869957@gmail.com.com</a></p>
+
+
 
 <h2>1. Overview</h2>
 <p>Toon Cast Studio (&quot;we&quot;, &quot;our&quot;, &quot;the App&quot;) is a 3D cartoon animation and video editor. Your projects, characters, recordings and videos are created and stored <strong>on your phone</strong>. We do not require an account and we do not run our own servers that collect your data.</p>
 
-<p>The App uses a few Google services that need the internet: <strong>advertising (Google AdMob)</strong>, <strong>subscriptions (Google Play Billing)</strong>, and a <strong>read-only list of Mega Town house owners (Google Firebase)</strong>. These are described below.</p>
+<p>The App uses a few Google services that need the internet: <strong>advertising (Google AdMob)</strong>, <strong>subscriptions (Google Play Billing)</strong>, <strong>usage analytics (Google Analytics for Firebase)</strong> and a <strong>read-only list of Mega Town house owners (Google Firebase)</strong>. These are described below.</p>
+
+
 
 <h2>2. Information stored only on your device</h2>
 <ul>
@@ -42,8 +46,10 @@
 <li>Cloud backup of app data is disabled (<code>allowBackup=&quot;false&quot;</code>).</li>
 </ul>
 
+
+
 <h2>3. Advertising (Google AdMob)</h2>
-<p>Free users see ads: a rewarded ad to export without watermark, unlock 1080p/60fps or unlock characters/items (24 hours per item or 2 hours per category pack), an interstitial ad at natural breaks (when leaving Live Mega Town or after a watermarked export, capped at once every 6 minutes) and an adaptive banner on the Home screen and Asset Library. <strong>Pro subscribers see no ads.</strong></p>
+<p>Free users see ads: a short rewarded ad to save a finished video (HD and 60 fps included) or to unlock characters/items (24 hours per item or 2 hours per category pack), an interstitial ad when leaving Live Mega Town (at least 5 minutes apart and at most 4 a day) and an adaptive banner on the Home screen and Asset Library. Saved videos have no watermark. <strong>Pro subscribers see no ads.</strong></p>
 
 <p>To show and measure ads, Google AdMob and its mediated ad partners (such as <strong>Unity Ads</strong>) may collect and process data from your device such as the <strong>Advertising ID</strong>, device and app information, approximate location derived from IP address, and ad interactions. This processing is governed by each provider&#x27;s privacy policy:</p>
 <ul>
@@ -54,32 +60,58 @@
 
 <p>Users in the European Economic Area, the UK and Switzerland are asked for consent through Google&#x27;s consent form before personalised ads are shown. You can reset or delete your Advertising ID in Android Settings → Google → Ads. Ads are limited to family-friendly content (rating PG).</p>
 
+
+
 <h2>4. Subscriptions (Google Play Billing)</h2>
 <p>Toon Cast Pro is a subscription sold through Google Play. Payment details are handled entirely by Google; we never see your card or bank details. The App only receives whether your subscription is active. You can cancel at any time in Google Play → Subscriptions.</p>
 
-<h2>5. Live Mega Town owner list (Google Firebase)</h2>
+
+
+<h2>5. Usage analytics (Google Analytics for Firebase)</h2>
+<p>We use <strong>Google Analytics for Firebase</strong> to understand how the App is used, so we can improve features and decide how often prompts and ads appear. The App records events such as creating a project, a video being rendered, saved or shared, a Pro screen being opened, an ad being watched and a purchase through Google Play. With these events Google Analytics collects an <strong>app-instance ID</strong>, the <strong>Advertising ID</strong>, device and app information and an <strong>approximate location derived from a masked IP address</strong>.</p>
+
+<p>We never send your projects, characters, recordings, videos, the text you type, your name or your email to Analytics, and we do not set a user ID. Users in the European Economic Area, the UK and Switzerland are asked through the same Google consent form, and Analytics stores its identifiers only after they agree.</p>
+<ul>
+<li>Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+<li>How Google uses data from apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+
+
+
+<h2>6. Live Mega Town owner list (Google Firebase)</h2>
 <p>Live Mega Town shows house nameplates with <strong>names and public Instagram usernames of people who asked to have a house</strong> (for example by commenting on our Instagram posts). The App only <strong>downloads</strong> this public list from Google Firebase (Firestore); it does not upload anything about you. Tapping &quot;Open Instagram&quot; opens Instagram&#x27;s public profile page outside the App.</p>
 
 <p>If your name or Instagram username appears in Mega Town and you want it removed, contact us at the email below and we will remove it.</p>
 
-<h2>6. Permissions</h2>
+
+
+<h2>7. Permissions</h2>
 <ul>
-<li><strong>Internet:</strong> ads, subscription status and the Mega Town owner list (see above).</li>
+<li><strong>Internet:</strong> ads, subscription status, usage analytics and the Mega Town owner list (see above).</li>
+<li><strong>Network state (<code>ACCESS_NETWORK_STATE</code>):</strong> to check for a working internet connection before a save ad.</li>
 <li><strong>Microphone (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> only when you choose to record a voiceover. Recordings stay on your device.</li>
 <li><strong>Files / Gallery (system picker, MediaStore; <code>WRITE_EXTERNAL_STORAGE</code> on Android 8–9 only):</strong> to import your own images/audio/projects and to save exported videos and images.</li>
-<li><strong>Advertising ID (<code>AD_ID</code>):</strong> used by Google AdMob as described in section 3.</li>
+<li><strong>Advertising ID (<code>AD_ID</code>):</strong> used by Google AdMob (section 3) and Google Analytics for Firebase (section 5).</li>
 </ul>
 
-<h2>7. Data retention and deletion</h2>
-<p>Everything the App stores lives on your phone. Delete projects inside the App, or remove all App data by clearing its storage in Android Settings or uninstalling the App. Data processed by Google is governed by Google&#x27;s policies linked above.</p>
 
-<h2>8. Children</h2>
+
+<h2>8. Data retention and deletion</h2>
+<p>Everything the App stores lives on your phone. Delete projects inside the App, or remove all App data by clearing its storage in Android Settings or uninstalling the App. Data processed by Google (ads, analytics, subscriptions) is governed by Google&#x27;s policies linked above.</p>
+
+
+
+<h2>9. Children</h2>
 <p>Toon Cast Studio is intended for users <strong>aged 13 and older</strong>. We do not knowingly collect personal data from children under 13.</p>
 
-<h2>9. Changes</h2>
+
+
+<h2>10. Changes</h2>
 <p>We will update this policy when features change and revise the Effective Date above.</p>
 
-<h2>10. Contact</h2>
+
+
+<h2>11. Contact</h2>
 <p><strong>Email:</strong> <a href="mailto:sonusk869957@gmail.com">sonusk869957@gmail.com</a></p>
 </body>
 </html>
